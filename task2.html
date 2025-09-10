@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Table</title>
+  <style>
+    table {
+      /* border-collapse: collapse; */
+      width: 80%;
+      margin:  auto;
+    }
+    th, td {
+      border: 1px solid #333;
+      text-align: center;
+    }
+    th {
+      background: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center;">Sample Table with Rowspan & Colspan</h2>
+
+  <table cellspacing="10" cellpadding="10">
+    <tr>
+      <th rowspan="2">ID</th>
+      <th colspan="2">Name</th>
+      <th rowspan="2">Department</th>
+    </tr>
+    <tr>
+      <th>First Name</th>
+      <th>Last Name</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Arun</td>
+      <td>Kumar</td>
+      <td rowspan="2">Computer Science</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Meena</td>
+      <td>Ravi</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td colspan="2">Suresh Babu</td>
+      <td>Mathematics</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Bala</td>
+      <td>Krishnan</td>
+      <td>Physics</td>
+    </tr>
+  </table>
+
+</body>
+</html>
